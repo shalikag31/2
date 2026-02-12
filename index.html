@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Agency</title>
+    <style>
+        body{
+            background-color: rgb(238, 215, 130);
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .heading{
+            color:white;
+            font-size:40px;
+            padding:15px;
+            margin-right:auto;
+        }
+
+        .destiny{
+            background-color: rgb(238, 215, 130);
+            display:flex;  
+            align-items:center;
+        }
+
+        .dest{
+            margin-left:25px;
+            font-size:25px;
+            padding:30px;
+            cursor:pointer;
+        }
+
+        .dest:hover{
+            text-decoration:underline;
+        }
+
+        .image{
+            position:relative;
+        }
+
+        .image img{
+            width:100%;
+            height:300px;
+            object-fit:cover;
+            display:block;
+        }
+
+        .colon{
+            font-size:30px;
+            position:absolute;
+            top:10%;
+            left:50%;
+            transform:translate(-50%,-50%);
+            color:black;
+        }
+
+        .dot{
+            text-align:center;
+            font-size:30px;
+            margin:40px 0;
+            color:black;
+        }
+
+        .group{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .group1{
+            padding:30px;
+            width:350px;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            text-align:center;
+        }
+
+        .group1 img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .visit{
+            font-size:20px;
+            margin-top:10px;
+        }
+
+        .tp{
+            text-align:center;
+            font-size:30px;
+            margin:40px 0;
+            color:black;
+        }
+
+        .pack{
+            display:flex;
+            justify-content:center;
+            gap:25px;
+            margin:40px;
+            flex-wrap:wrap;
+        }
+
+        .cost{
+            font-size:20px;
+            width:250px;
+            padding:20px;
+            border:2px solid #888;
+            border-radius:12px;
+            transition:0.3s;
+            background-color:rgb(130, 198, 238);
+            text-align:center;
+        }
+
+        .cost:hover{
+            transform:scale(1.05);
+        }
+
+        .cost ul{
+            text-align:left;
+        }
+
+        .booking{
+            background-color:#028502;
+            color:white;
+            padding:8px 15px;
+            border:none;
+            border-radius:6px;
+            cursor:pointer;
+        }
+
+        .booking:hover{
+            background-color:red;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="destiny">
+        <h2 class="heading"><b>SKY AURA AGENCY</b></h2>
+        <h2 class="dest">Home</h2>
+        <h2 class="dest">Destination</h2>
+        <h2 class="dest">Packages</h2>
+        <h2 class="dest">Contact</h2>
+    </div>
+
+    <div class="image">
+        <img src="https://media.istockphoto.com/id/1917023956/photo/happy-woman-with-a-yellow-hiking-backpack-enjoying-the-mountain-landscape.jpg?s=2048x2048&w=is&k=20&c=5nahsW4NRInEZKsXL0CyK9jvd3DmGQj6EBjdVW8kzwA=">
+        <div class="colon"><b>EXPLORE THE WORLD WITH US</b></div>
+    </div>
+
+    <div class="dot"><b>Top Destination</b></div>
+
+    <div class="group">
+
+        <div class="group1">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/045/132/934/small/a-beautiful-picture-of-the-eiffel-tower-in-paris-the-capital-of-france-with-a-wonderful-background-in-wonderful-natural-colors-photo.jpg">
+            <div class="visit">
+                <b>Paris</b><hr>
+                The City of Love, Lights and iconic Eiffel tower views!!
+            </div>
+        </div>
+
+        <div class="group1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrI1C1W3a1Fv1zCu1TGBnmCjYBLnoeQR-o5A&s">
+            <div class="visit">
+                <b>Maldives</b><hr>
+                Crystal clear waters and luxury beach resorts await!!
+            </div>
+        </div>
+
+        <div class="group1">
+            <img src="https://media.istockphoto.com/id/1454217037/photo/statue-of-liberty-and-new-york-city-skyline-with-manhattan-financial-district-world-trade.jpg?s=612x612&w=0&k=20&c=6V54_qVlDfo59GLEdY2W8DOjLbbHTJ9y4AnJ58a3cis=">
+            <div class="visit">
+                <b>New York</b><hr>
+                The City that never sleeps with iconic skyline views!!
+            </div>
+        </div>
+
+    </div>
+
+    <div class="tp"><b>Travel Packages</b></div>
+
+    <div class="pack">
+
+        <div class="cost">
+            <b>BASIC</b><br>$700<hr>
+            <ul>
+                <li>3 days stay</li>
+                <li>Standard hotel</li>
+                <li>Free breakfast</li>
+            </ul>
+            <button class="booking">Book Now</button>
+        </div>
+
+        <div class="cost">
+            <b>PREMIUM</b><br>$1500<hr>
+            <ul>
+                <li>5 days stay</li>
+                <li>Luxury hotel</li>
+                <li>All meals included</li>
+            </ul>
+            <button class="booking">Book Now</button>
+        </div>
+
+        <div class="cost">
+            <b>LUXURY</b><br>$2100<hr>
+            <ul>
+                <li>7 days stay</li>
+                <li>5-star resort</li>
+                <li>All inclusive + Tours</li>
+            </ul>
+            <button class="booking">Book Now</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <hr><br>
+        <b>Contact: shaagency@explore.com | +91 8825839910</b><br><br>
+        <b>Follow us: Instagram | Facebook | Twitter</b>
+    </footer>
+
+</body>
+</html>
